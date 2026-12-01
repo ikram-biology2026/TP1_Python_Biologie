@@ -5,12 +5,12 @@ Project Description
 This project introduces basic Python programming for biological data analysis.
 
 Objectives
--Create numerical arrays using NumPy.
--Calculate the average growth of cell numbers.
--Visualize cell growth over time using Matplotlib.
+- Create numerical arrays using NumPy.
+- Calculate the average growth of cell numbers.
+- Visualize cell growth over time using Matplotlib.
 
 Tools
--Python
--Numpy
--Matplotlib
--GitHub
+- Python
+- Numpy
+- Matplotlib
+- GitHub
