@@ -10,7 +10,7 @@ import matplotlib.pyplot as plt
 plt.plot(heures,cellules,
          marker='o',color='green')
 plt.title("Croissance cellulaire au fil du temps")
-plt.ylabel("Temps(heures)")
-plt.xlabel("Nombre de cellules")
+plt.xlabel("Temps(heures)")
+plt.ylabel("Nombre de cellules")
 plt.grid(True)
 plt.show()
